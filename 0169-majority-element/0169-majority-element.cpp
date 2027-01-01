@@ -1,32 +1,15 @@
 class Solution {
 public:
     int majorityElement(vector<int>& nums) {
-        int person = 0;
-        int count = 0;
-
-        for(int it: nums){
-            if(count == 0)
-            person = it;
-
-            if(it == person){
-                count++;
-            }else{
-                count--;
+        map<int, int> mp;
+        for(int i = 0; i< nums.size(); i++){
+            mp[nums[i]]++;
+        }
+        for(auto it: mp){
+            if(it.second > (nums.size() / 2)){
+                return it.first;
             }
         }
-        return person;
+        return -1;
     }
 };
-        // approach 1
-        // map<int, int> mp;
-
-        // for (auto x : nums) {
-        //     mp[x]++;
-        // }
-
-        // auto maxi = max_element(mp.begin(), mp.end(),
-        //     [](const auto& a, const auto& b) {
-        //         return a.second < b.second;
-        //     });
-
-        // return maxi->first;
