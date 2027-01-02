@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/BeastVJ/BeastVJ-POTD-LEETCODE/tree/main/0001-two-sum/) | Easy |
 | [0015-3sum](https://github.com/BeastVJ/BeastVJ-POTD-LEETCODE/tree/main/0015-3sum/) | Medium |
+| [0018-4sum](https://github.com/BeastVJ/BeastVJ-POTD-LEETCODE/tree/main/0018-4sum/) | Medium |
 | [0031-next-permutation](https://github.com/BeastVJ/BeastVJ-POTD-LEETCODE/tree/main/0031-next-permutation/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/BeastVJ/BeastVJ-POTD-LEETCODE/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0048-rotate-image](https://github.com/BeastVJ/BeastVJ-POTD-LEETCODE/tree/main/0048-rotate-image/) | Medium |
@@ -398,6 +399,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/BeastVJ/BeastVJ-POTD-LEETCODE/tree/main/0015-3sum/) | Medium |
+| [0018-4sum](https://github.com/BeastVJ/BeastVJ-POTD-LEETCODE/tree/main/0018-4sum/) | Medium |
 | [0031-next-permutation](https://github.com/BeastVJ/BeastVJ-POTD-LEETCODE/tree/main/0031-next-permutation/) | Medium |
 | [0061-rotate-list](https://github.com/BeastVJ/BeastVJ-POTD-LEETCODE/tree/main/0061-rotate-list/) | Medium |
 | [0125-valid-palindrome](https://github.com/BeastVJ/BeastVJ-POTD-LEETCODE/tree/main/0125-valid-palindrome/) | Easy |
@@ -448,6 +450,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/BeastVJ/BeastVJ-POTD-LEETCODE/tree/main/0015-3sum/) | Medium |
+| [0018-4sum](https://github.com/BeastVJ/BeastVJ-POTD-LEETCODE/tree/main/0018-4sum/) | Medium |
 | [0169-majority-element](https://github.com/BeastVJ/BeastVJ-POTD-LEETCODE/tree/main/0169-majority-element/) | Easy |
 | [0242-valid-anagram](https://github.com/BeastVJ/BeastVJ-POTD-LEETCODE/tree/main/0242-valid-anagram/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/BeastVJ/BeastVJ-POTD-LEETCODE/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
